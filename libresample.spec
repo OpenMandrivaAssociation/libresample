@@ -55,7 +55,7 @@ This package contains the static libresample library and its header files.
 
 %prep
 %setup -q
-%patch0 -p0
+%patch 0 -p0
 
 %build
 export CC="%{__cc}"
